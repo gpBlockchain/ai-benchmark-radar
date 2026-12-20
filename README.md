@@ -2,7 +2,7 @@
 
 自动化追踪全球主流与细分 AI 模型评测榜单及评测动态，每周一北京时间 `09:00`（UTC+8）通过 GitHub Actions 自动刷新。
 
-- **最新快照**：`2026-W51` · 更新时间：`2026-12-20T23:18:59+08:00` (Asia/Shanghai, UTC+8)
+- **最新快照**：`2026-W51` · 更新时间：`2026-12-20T23:20:28+08:00` (Asia/Shanghai, UTC+8)
 - **已接入活跃榜单**：`38` 个（累计追踪 `3738` 条模型评测记录）
 - **采集状态**：`15` 个采集器正常 / `0` 个异常（失败源自动保留上期快照并标 `stale`）
 - **周报归档**：[`reports/2026-W51.md`](reports/2026-W51.md) · **全网评测源调研目录**：[`CATALOG.md`](CATALOG.md)
@@ -466,19 +466,19 @@
 | `clinical_bench` | OK | 1 | 0.3s | — |
 | `epoch_ai` | OK | 7 | 0.8s | — |
 | `forecastbench` | OK | 1 | 0.2s | — |
-| `gaia` | OK | 1 | 0.3s | — |
-| `hf_official` | OK | 2 | 0.1s | — |
-| `html_boards` | OK | 9 | 5.4s | — |
-| `livebench` | OK | 1 | 0.8s | — |
-| `lmarena` | OK | 7 | 1.0s | — |
-| `medbench` | OK | 3 | 2.0s | — |
-| `osworld` | OK | 1 | 0.3s | — |
-| `simplebench` | OK | 1 | 0.1s | — |
-| `superclue` | OK | 1 | 1.5s | — |
+| `gaia` | OK | 1 | 0.4s | — |
+| `hf_official` | OK | 2 | 0.3s | — |
+| `html_boards` | OK | 9 | 5.2s | — |
+| `livebench` | OK | 1 | 0.6s | — |
+| `lmarena` | OK | 7 | 1.2s | — |
+| `medbench` | OK | 3 | 1.9s | — |
+| `osworld` | OK | 1 | 0.2s | — |
+| `simplebench` | OK | 1 | 0.3s | — |
+| `superclue` | OK | 1 | 1.2s | — |
 | `swe_bench_live` | OK | 1 | 0.2s | — |
 | `terminal_bench` | OK | 1 | 1.5s | — |
-| `vectara` | OK | 1 | 0.3s | — |
-| `news_rss` | OK | 40 items | 7.7s | — |
+| `vectara` | OK | 1 | 0.4s | — |
+| `news_rss` | OK | 40 items | 6.1s | — |
 
 ## 本地运行
 

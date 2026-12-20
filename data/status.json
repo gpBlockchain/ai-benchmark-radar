@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:18:59+08:00",
+  "generated_at": "2026-12-20T23:20:28+08:00",
   "week_id": "2026-W51",
   "summary": {
     "collectors_ok": 15,
@@ -16,17 +16,14 @@
     "osworld": [
       "osworld_2"
     ],
-    "vectara": [
-      "vectara_hallucination"
+    "livebench": [
+      "livebench_2"
     ],
     "gaia": [
       "gaia_validation"
     ],
-    "simplebench": [
-      "simplebench"
-    ],
-    "livebench": [
-      "livebench_2"
+    "vectara": [
+      "vectara_hallucination"
     ],
     "epoch_ai": [
       "epoch_eci",
@@ -37,6 +34,15 @@
       "epoch_simpleqa_verified",
       "epoch_fictionlivebench"
     ],
+    "simplebench": [
+      "simplebench"
+    ],
+    "forecastbench": [
+      "forecastbench_tournament"
+    ],
+    "clinical_bench": [
+      "clinical_benchmarks"
+    ],
     "lmarena": [
       "lmarena_text",
       "lmarena_webdev",
@@ -46,15 +52,9 @@
       "lmarena_t2i",
       "lmarena_t2v"
     ],
-    "forecastbench": [
-      "forecastbench_tournament"
-    ],
     "hf_official": [
       "hf_agents_last_exam",
       "hf_vals_finance_agent"
-    ],
-    "clinical_bench": [
-      "clinical_benchmarks"
     ],
     "terminal_bench": [
       "terminal_bench_4_1"
@@ -87,8 +87,8 @@
         "clinical_benchmarks"
       ],
       "models_stored": 30,
-      "duration_s": 0.33,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.34,
+      "last_success_at": "2026-12-20T23:20:17+08:00",
       "error": null
     },
     "epoch_ai": {
@@ -105,7 +105,7 @@
       ],
       "models_stored": 210,
       "duration_s": 0.83,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     },
     "forecastbench": {
@@ -115,8 +115,8 @@
         "forecastbench_tournament"
       ],
       "models_stored": 30,
-      "duration_s": 0.19,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.24,
+      "last_success_at": "2026-12-20T23:20:17+08:00",
       "error": null
     },
     "gaia": {
@@ -126,8 +126,8 @@
         "gaia_validation"
       ],
       "models_stored": 30,
-      "duration_s": 0.35,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.38,
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     },
     "hf_official": {
@@ -138,8 +138,8 @@
         "hf_vals_finance_agent"
       ],
       "models_stored": 27,
-      "duration_s": 0.15,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.27,
+      "last_success_at": "2026-12-20T23:20:17+08:00",
       "error": null
     },
     "html_boards": {
@@ -157,8 +157,8 @@
         "rele_chinese"
       ],
       "models_stored": 232,
-      "duration_s": 5.42,
-      "last_success_at": "2026-12-20T23:18:52+08:00",
+      "duration_s": 5.15,
+      "last_success_at": "2026-12-20T23:20:22+08:00",
       "error": null
     },
     "livebench": {
@@ -168,8 +168,8 @@
         "livebench_2"
       ],
       "models_stored": 30,
-      "duration_s": 0.8,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.57,
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     },
     "lmarena": {
@@ -185,8 +185,8 @@
         "lmarena_t2v"
       ],
       "models_stored": 210,
-      "duration_s": 0.96,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 1.22,
+      "last_success_at": "2026-12-20T23:20:17+08:00",
       "error": null
     },
     "medbench": {
@@ -198,8 +198,8 @@
         "medbench_agent"
       ],
       "models_stored": 30,
-      "duration_s": 1.99,
-      "last_success_at": "2026-12-20T23:18:48+08:00",
+      "duration_s": 1.89,
+      "last_success_at": "2026-12-20T23:20:18+08:00",
       "error": null
     },
     "osworld": {
@@ -209,8 +209,8 @@
         "osworld_2"
       ],
       "models_stored": 20,
-      "duration_s": 0.26,
-      "last_success_at": "2026-12-20T23:18:45+08:00",
+      "duration_s": 0.25,
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     },
     "simplebench": {
@@ -220,8 +220,8 @@
         "simplebench"
       ],
       "models_stored": 30,
-      "duration_s": 0.14,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.26,
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     },
     "superclue": {
@@ -231,8 +231,8 @@
         "superclue_general"
       ],
       "models_stored": 21,
-      "duration_s": 1.49,
-      "last_success_at": "2026-12-20T23:18:47+08:00",
+      "duration_s": 1.2,
+      "last_success_at": "2026-12-20T23:20:17+08:00",
       "error": null
     },
     "swe_bench_live": {
@@ -243,7 +243,7 @@
       ],
       "models_stored": 25,
       "duration_s": 0.23,
-      "last_success_at": "2026-12-20T23:18:45+08:00",
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     },
     "terminal_bench": {
@@ -254,7 +254,7 @@
       ],
       "models_stored": 30,
       "duration_s": 1.53,
-      "last_success_at": "2026-12-20T23:18:47+08:00",
+      "last_success_at": "2026-12-20T23:20:17+08:00",
       "error": null
     },
     "vectara": {
@@ -264,16 +264,16 @@
         "vectara_hallucination"
       ],
       "models_stored": 30,
-      "duration_s": 0.31,
-      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "duration_s": 0.41,
+      "last_success_at": "2026-12-20T23:20:16+08:00",
       "error": null
     }
   },
   "news": {
     "status": "ok",
     "count": 40,
-    "duration_s": 7.66,
-    "last_success_at": "2026-12-20T23:18:59+08:00",
+    "duration_s": 6.13,
+    "last_success_at": "2026-12-20T23:20:28+08:00",
     "error": null
   }
 }
