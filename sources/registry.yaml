@@ -1,0 +1,100 @@
+# Registry of AI benchmark collectors and news feeds.
+# Each entry maps to a module in sources/<module>.py exposing collect(timeout: int).
+
+collectors:
+  - id: lmarena
+    module: sources.lmarena
+    enabled: true
+    timeout: 60
+    description: "LMArena official HuggingFace dataset (text, webdev, vision, agent, search, text_to_image, text_to_video)"
+
+  - id: epoch_ai
+    module: sources.epoch_ai
+    enabled: true
+    timeout: 60
+    description: "Epoch AI benchmark_data.zip (ECI, FrontierMath, GPQA Diamond, HLE, SimpleQA Verified, Fiction.liveBench)"
+
+  - id: livebench
+    module: sources.livebench
+    enabled: true
+    timeout: 30
+    description: "LiveBench 2.0 contamination-free monthly benchmark CSV"
+
+  - id: terminal_bench
+    module: sources.terminal_bench
+    enabled: true
+    timeout: 30
+    description: "Terminal-Bench 4.1 via Harbor Hub leaderboard-read JSON API"
+
+  - id: swe_bench_live
+    module: sources.swe_bench_live
+    enabled: true
+    timeout: 30
+    description: "SWE-bench Live continuously updated multilingual issue resolution JSONL"
+
+  - id: osworld
+    module: sources.osworld
+    enabled: true
+    timeout: 30
+    description: "OSWorld 2.0 desktop computer-use agent leaderboard JSON"
+
+  - id: gaia
+    module: sources.gaia
+    enabled: true
+    timeout: 30
+    description: "GAIA general AI assistant leaderboard via HuggingFace parquet"
+
+  - id: vectara
+    module: sources.vectara
+    enabled: true
+    timeout: 30
+    description: "Vectara Hallucination Leaderboard via HuggingFace parquet"
+
+  - id: simplebench
+    module: sources.simplebench
+    enabled: true
+    timeout: 25
+    description: "SimpleBench everyday commonsense reasoning static JS"
+
+  - id: superclue
+    module: sources.superclue
+    enabled: true
+    timeout: 30
+    description: "SuperCLUE Chinese general LLM leaderboard monthly xlsx"
+
+  - id: medbench
+    module: sources.medbench
+    enabled: true
+    timeout: 25
+    description: "MedBench medical LLM / VLM / Agent ranking JSON API"
+
+  - id: clinical_bench
+    module: sources.clinical_bench
+    enabled: true
+    timeout: 25
+    description: "Clinical Benchmarks 14-benchmark composite index CSV"
+
+  - id: forecastbench
+    module: sources.forecastbench
+    enabled: true
+    timeout: 30
+    description: "ForecastBench future-event forecasting tournament leaderboard"
+
+  - id: hf_official
+    module: sources.hf_official
+    enabled: true
+    timeout: 35
+    description: "HuggingFace official benchmark leaderboards API (Agents' Last Exam, Terminal-Bench, Finance Agent)"
+
+  - id: html_boards
+    module: sources.html_boards
+    enabled: true
+    timeout: 60
+    description: "Clean SSR HTML & GitHub MD boards (Artificial Analysis, Vals Index/Legal/Finance/Science, MathArena, ARC Prize, LAC-Bench, ReLE Chinese)"
+
+news:
+  id: news_rss
+  module: sources.news_rss
+  enabled: true
+  timeout: 45
+  description: "Benchmark & evaluation RSS/Atom feeds"

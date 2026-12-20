@@ -1,0 +1,279 @@
+{
+  "generated_at": "2026-12-20T23:18:59+08:00",
+  "week_id": "2026-W51",
+  "summary": {
+    "collectors_ok": 15,
+    "collectors_error": 0,
+    "total_boards": 38,
+    "stale_boards": 0,
+    "total_models_tracked": 3738,
+    "news_items": 40
+  },
+  "source_board_ids": {
+    "swe_bench_live": [
+      "swe_bench_live"
+    ],
+    "osworld": [
+      "osworld_2"
+    ],
+    "vectara": [
+      "vectara_hallucination"
+    ],
+    "gaia": [
+      "gaia_validation"
+    ],
+    "simplebench": [
+      "simplebench"
+    ],
+    "livebench": [
+      "livebench_2"
+    ],
+    "epoch_ai": [
+      "epoch_eci",
+      "epoch_frontiermath_t13",
+      "epoch_frontiermath_t4",
+      "epoch_gpqa_diamond",
+      "epoch_hle",
+      "epoch_simpleqa_verified",
+      "epoch_fictionlivebench"
+    ],
+    "lmarena": [
+      "lmarena_text",
+      "lmarena_webdev",
+      "lmarena_agent",
+      "lmarena_vision",
+      "lmarena_search",
+      "lmarena_t2i",
+      "lmarena_t2v"
+    ],
+    "forecastbench": [
+      "forecastbench_tournament"
+    ],
+    "hf_official": [
+      "hf_agents_last_exam",
+      "hf_vals_finance_agent"
+    ],
+    "clinical_bench": [
+      "clinical_benchmarks"
+    ],
+    "terminal_bench": [
+      "terminal_bench_4_1"
+    ],
+    "superclue": [
+      "superclue_general"
+    ],
+    "medbench": [
+      "medbench_llm",
+      "medbench_vlm",
+      "medbench_agent"
+    ],
+    "html_boards": [
+      "artificial_analysis_intelligence",
+      "vals_index",
+      "vals_legal",
+      "vals_finance",
+      "vals_science",
+      "matharena",
+      "arc_prize_v2",
+      "lac_bench",
+      "rele_chinese"
+    ]
+  },
+  "collectors": {
+    "clinical_bench": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "clinical_benchmarks"
+      ],
+      "models_stored": 30,
+      "duration_s": 0.33,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "epoch_ai": {
+      "status": "ok",
+      "boards": 7,
+      "board_ids": [
+        "epoch_eci",
+        "epoch_frontiermath_t13",
+        "epoch_frontiermath_t4",
+        "epoch_gpqa_diamond",
+        "epoch_hle",
+        "epoch_simpleqa_verified",
+        "epoch_fictionlivebench"
+      ],
+      "models_stored": 210,
+      "duration_s": 0.83,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "forecastbench": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "forecastbench_tournament"
+      ],
+      "models_stored": 30,
+      "duration_s": 0.19,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "gaia": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "gaia_validation"
+      ],
+      "models_stored": 30,
+      "duration_s": 0.35,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "hf_official": {
+      "status": "ok",
+      "boards": 2,
+      "board_ids": [
+        "hf_agents_last_exam",
+        "hf_vals_finance_agent"
+      ],
+      "models_stored": 27,
+      "duration_s": 0.15,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "html_boards": {
+      "status": "ok",
+      "boards": 9,
+      "board_ids": [
+        "artificial_analysis_intelligence",
+        "vals_index",
+        "vals_legal",
+        "vals_finance",
+        "vals_science",
+        "matharena",
+        "arc_prize_v2",
+        "lac_bench",
+        "rele_chinese"
+      ],
+      "models_stored": 232,
+      "duration_s": 5.42,
+      "last_success_at": "2026-12-20T23:18:52+08:00",
+      "error": null
+    },
+    "livebench": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "livebench_2"
+      ],
+      "models_stored": 30,
+      "duration_s": 0.8,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "lmarena": {
+      "status": "ok",
+      "boards": 7,
+      "board_ids": [
+        "lmarena_text",
+        "lmarena_webdev",
+        "lmarena_agent",
+        "lmarena_vision",
+        "lmarena_search",
+        "lmarena_t2i",
+        "lmarena_t2v"
+      ],
+      "models_stored": 210,
+      "duration_s": 0.96,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "medbench": {
+      "status": "ok",
+      "boards": 3,
+      "board_ids": [
+        "medbench_llm",
+        "medbench_vlm",
+        "medbench_agent"
+      ],
+      "models_stored": 30,
+      "duration_s": 1.99,
+      "last_success_at": "2026-12-20T23:18:48+08:00",
+      "error": null
+    },
+    "osworld": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "osworld_2"
+      ],
+      "models_stored": 20,
+      "duration_s": 0.26,
+      "last_success_at": "2026-12-20T23:18:45+08:00",
+      "error": null
+    },
+    "simplebench": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "simplebench"
+      ],
+      "models_stored": 30,
+      "duration_s": 0.14,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    },
+    "superclue": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "superclue_general"
+      ],
+      "models_stored": 21,
+      "duration_s": 1.49,
+      "last_success_at": "2026-12-20T23:18:47+08:00",
+      "error": null
+    },
+    "swe_bench_live": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "swe_bench_live"
+      ],
+      "models_stored": 25,
+      "duration_s": 0.23,
+      "last_success_at": "2026-12-20T23:18:45+08:00",
+      "error": null
+    },
+    "terminal_bench": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "terminal_bench_4_1"
+      ],
+      "models_stored": 30,
+      "duration_s": 1.53,
+      "last_success_at": "2026-12-20T23:18:47+08:00",
+      "error": null
+    },
+    "vectara": {
+      "status": "ok",
+      "boards": 1,
+      "board_ids": [
+        "vectara_hallucination"
+      ],
+      "models_stored": 30,
+      "duration_s": 0.31,
+      "last_success_at": "2026-12-20T23:18:46+08:00",
+      "error": null
+    }
+  },
+  "news": {
+    "status": "ok",
+    "count": 40,
+    "duration_s": 7.66,
+    "last_success_at": "2026-12-20T23:18:59+08:00",
+    "error": null
+  }
+}
