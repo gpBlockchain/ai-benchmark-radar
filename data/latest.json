@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T23:20:28+08:00",
-  "week_id": "2026-W51",
+  "generated_at": "2026-12-21T09:09:50+08:00",
+  "week_id": "2026-W52",
   "boards": {
     "arc_prize_v2": {
       "id": "arc_prize_v2",
@@ -11,7 +11,7 @@
       "metric": "ARC-AGI-2 (%)",
       "higher_is_better": true,
       "updated_at": "2026-12-14",
-      "fetched_at": "2026-12-20T23:20:19+08:00",
+      "fetched_at": "2026-12-21T09:09:41+08:00",
       "stale": false,
       "total_models": 122,
       "entries": [
@@ -336,7 +336,7 @@
       "metric": "Intelligence Index",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 41,
       "entries": [
@@ -650,7 +650,7 @@
       "metric": "Index Score",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 161,
       "entries": [
@@ -964,7 +964,7 @@
       "metric": "ECI Score",
       "higher_is_better": true,
       "updated_at": "2026-12-17",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
       "total_models": 273,
       "entries": [
@@ -1278,7 +1278,7 @@
       "metric": "Score (%)",
       "higher_is_better": true,
       "updated_at": "2026-01-27",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
       "total_models": 43,
       "entries": [
@@ -1588,10 +1588,10 @@
       "source_url": "https://epoch.ai/benchmarks/frontiermath",
       "metric": "Accuracy (%)",
       "higher_is_better": true,
-      "updated_at": "2026-12-17",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "updated_at": "2026-12-18",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
-      "total_models": 141,
+      "total_models": 143,
       "entries": [
         {
           "rank": 1,
@@ -1902,10 +1902,10 @@
       "source_url": "https://epoch.ai/benchmarks/frontiermath",
       "metric": "Accuracy (%)",
       "higher_is_better": true,
-      "updated_at": "2026-12-17",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "updated_at": "2026-12-18",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
-      "total_models": 97,
+      "total_models": 99,
       "entries": [
         {
           "rank": 1,
@@ -2216,10 +2216,10 @@
       "source_url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "metric": "Accuracy (%)",
       "higher_is_better": true,
-      "updated_at": "2026-12-17",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "updated_at": "2026-12-18",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
-      "total_models": 358,
+      "total_models": 360,
       "entries": [
         {
           "rank": 1,
@@ -2531,7 +2531,7 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "2026-10-07",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
       "total_models": 51,
       "entries": [
@@ -2844,10 +2844,10 @@
       "source_url": "https://epoch.ai/benchmarks",
       "metric": "Accuracy (%)",
       "higher_is_better": true,
-      "updated_at": "2026-12-17",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "updated_at": "2026-12-18",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
-      "total_models": 120,
+      "total_models": 122,
       "entries": [
         {
           "rank": 1,
@@ -3159,7 +3159,7 @@
       "metric": "Overall Score",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 413,
       "entries": [
@@ -3383,7 +3383,7 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "2025-05-27",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 92,
       "entries": [
@@ -3697,7 +3697,7 @@
       "metric": "Score (%)",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 11,
       "entries": [
@@ -3788,7 +3788,7 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 16,
       "entries": [
@@ -3914,7 +3914,7 @@
       "metric": "Overall CSR",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:22+08:00",
+      "fetched_at": "2026-12-21T09:09:43+08:00",
       "stale": false,
       "total_models": 14,
       "entries": [
@@ -4026,7 +4026,7 @@
       "metric": "Global Avg",
       "higher_is_better": true,
       "updated_at": "2026-12-16",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 34,
       "entries": [
@@ -4520,7 +4520,7 @@
       "metric": "Score",
       "higher_is_better": true,
       "updated_at": "2026-12-18",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 78,
       "entries": [
@@ -4834,7 +4834,7 @@
       "metric": "Elo",
       "higher_is_better": true,
       "updated_at": "2026-11-19",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 45,
       "entries": [
@@ -5148,7 +5148,7 @@
       "metric": "Elo",
       "higher_is_better": true,
       "updated_at": "2026-12-16",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 90,
       "entries": [
@@ -5462,7 +5462,7 @@
       "metric": "Elo",
       "higher_is_better": true,
       "updated_at": "2026-12-16",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
       "total_models": 52,
       "entries": [
@@ -5776,7 +5776,7 @@
       "metric": "Elo",
       "higher_is_better": true,
       "updated_at": "2026-12-18",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 430,
       "entries": [
@@ -6090,7 +6090,7 @@
       "metric": "Elo",
       "higher_is_better": true,
       "updated_at": "2026-11-25",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 170,
       "entries": [
@@ -6404,7 +6404,7 @@
       "metric": "Elo",
       "higher_is_better": true,
       "updated_at": "2026-12-18",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 172,
       "entries": [
@@ -6718,7 +6718,7 @@
       "metric": "Expected Performance (%)",
       "higher_is_better": true,
       "updated_at": "2026-12-14",
-      "fetched_at": "2026-12-20T23:20:18+08:00",
+      "fetched_at": "2026-12-21T09:09:40+08:00",
       "stale": false,
       "total_models": 126,
       "entries": [
@@ -6942,7 +6942,7 @@
       "metric": "Overall Score",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:18+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 10,
       "entries": [
@@ -7026,7 +7026,7 @@
       "metric": "Overall Score",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:18+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 10,
       "entries": [
@@ -7110,7 +7110,7 @@
       "metric": "Overall Score",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:18+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 10,
       "entries": [
@@ -7194,7 +7194,7 @@
       "metric": "Success Rate (%)",
       "higher_is_better": true,
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
       "total_models": 20,
       "entries": [
@@ -7428,7 +7428,7 @@
       "metric": "ReLE 中文分",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:22+08:00",
+      "fetched_at": "2026-12-21T09:09:43+08:00",
       "stale": false,
       "total_models": 8,
       "entries": [
@@ -7498,7 +7498,7 @@
       "metric": "Score (%)",
       "higher_is_better": true,
       "updated_at": "2026-12-19",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 122,
       "entries": [
@@ -7812,7 +7812,7 @@
       "metric": "总分",
       "higher_is_better": true,
       "updated_at": "2026-11",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
       "total_models": 21,
       "entries": [
@@ -7973,7 +7973,7 @@
       "metric": "Resolved (%)",
       "higher_is_better": true,
       "updated_at": "2026-12-03",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:37+08:00",
       "stale": false,
       "total_models": 25,
       "entries": [
@@ -8287,7 +8287,7 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "2026-12-20",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
       "total_models": 73,
       "entries": [
@@ -8601,9 +8601,9 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
-      "total_models": 54,
+      "total_models": 55,
       "entries": [
         {
           "rank": 1,
@@ -8915,9 +8915,9 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
-      "total_models": 36,
+      "total_models": 37,
       "entries": [
         {
           "rank": 1,
@@ -9131,6 +9131,16 @@
         },
         {
           "rank": 22,
+          "model": "Muse Glimmer 1.5 30B",
+          "organization": "",
+          "score": 56.78,
+          "score_display": "56.78%",
+          "extra": {
+            "cost": "$0.71"
+          }
+        },
+        {
+          "rank": 23,
           "model": "Ergo 1.0",
           "organization": "",
           "score": 56.59,
@@ -9140,7 +9150,7 @@
           }
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "GLM 5.4",
           "organization": "",
           "score": 56.09,
@@ -9150,7 +9160,7 @@
           }
         },
         {
-          "rank": 24,
+          "rank": 25,
           "model": "Mistral Large 4",
           "organization": "",
           "score": 54.58,
@@ -9160,7 +9170,7 @@
           }
         },
         {
-          "rank": 25,
+          "rank": 26,
           "model": "Inkling 2 Small",
           "organization": "",
           "score": 54.39,
@@ -9170,7 +9180,7 @@
           }
         },
         {
-          "rank": 26,
+          "rank": 27,
           "model": "Step 5 Preview",
           "organization": "",
           "score": 53.28,
@@ -9180,7 +9190,7 @@
           }
         },
         {
-          "rank": 27,
+          "rank": 28,
           "model": "MiniMax-M3.1-Flash",
           "organization": "",
           "score": 51.88,
@@ -9190,7 +9200,7 @@
           }
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "Kimi K3",
           "organization": "",
           "score": 51.15,
@@ -9200,23 +9210,13 @@
           }
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "GLM 5.3 Flash",
           "organization": "",
           "score": 49.57,
           "score_display": "49.57%",
           "extra": {
             "cost": "$2.05"
-          }
-        },
-        {
-          "rank": 30,
-          "model": "Muse Spark Open",
-          "organization": "",
-          "score": 45.58,
-          "score_display": "45.58%",
-          "extra": {
-            "cost": "$4.75"
           }
         }
       ]
@@ -9229,9 +9229,9 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
-      "total_models": 46,
+      "total_models": 47,
       "entries": [
         {
           "rank": 1,
@@ -9325,6 +9325,16 @@
         },
         {
           "rank": 10,
+          "model": "Muse Glimmer 1.5 30B",
+          "organization": "",
+          "score": 76.12,
+          "score_display": "76.12%",
+          "extra": {
+            "cost": "$0.29"
+          }
+        },
+        {
+          "rank": 11,
           "model": "Muse Ember",
           "organization": "",
           "score": 75.87,
@@ -9334,7 +9344,7 @@
           }
         },
         {
-          "rank": 11,
+          "rank": 12,
           "model": "GPT-6.3 Astra",
           "organization": "",
           "score": 75.46,
@@ -9344,7 +9354,7 @@
           }
         },
         {
-          "rank": 12,
+          "rank": 13,
           "model": "Claude Opus 5.5",
           "organization": "",
           "score": 75.36,
@@ -9354,7 +9364,7 @@
           }
         },
         {
-          "rank": 13,
+          "rank": 14,
           "model": "Grok 4.7",
           "organization": "",
           "score": 75.01,
@@ -9364,7 +9374,7 @@
           }
         },
         {
-          "rank": 14,
+          "rank": 15,
           "model": "Inkling 2 Small",
           "organization": "",
           "score": 74.75,
@@ -9374,7 +9384,7 @@
           }
         },
         {
-          "rank": 15,
+          "rank": 16,
           "model": "GLM 5.4",
           "organization": "",
           "score": 74.71,
@@ -9384,7 +9394,7 @@
           }
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "DeepSeek V4.1 Flash 1017",
           "organization": "",
           "score": 74.14,
@@ -9394,7 +9404,7 @@
           }
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "MiniMax-M4",
           "organization": "",
           "score": 74.06,
@@ -9404,7 +9414,7 @@
           }
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "MiMo V2.6 Pro",
           "organization": "",
           "score": 74.06,
@@ -9414,7 +9424,7 @@
           }
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Kimi K3",
           "organization": "",
           "score": 73.63,
@@ -9424,7 +9434,7 @@
           }
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "Step 5 Preview",
           "organization": "",
           "score": 72.8,
@@ -9434,7 +9444,7 @@
           }
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Claude Haiku 5.5",
           "organization": "",
           "score": 72.69,
@@ -9444,7 +9454,7 @@
           }
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "GPT-6.2 Astra",
           "organization": "",
           "score": 72.56,
@@ -9454,7 +9464,7 @@
           }
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "DeepSeek V4.1 Flash 1214",
           "organization": "",
           "score": 72.24,
@@ -9464,7 +9474,7 @@
           }
         },
         {
-          "rank": 24,
+          "rank": 25,
           "model": "Claude Fable 5.2",
           "organization": "",
           "score": 72.23,
@@ -9474,7 +9484,7 @@
           }
         },
         {
-          "rank": 25,
+          "rank": 26,
           "model": "Gemini 3.8 Flash",
           "organization": "",
           "score": 71.98,
@@ -9484,7 +9494,7 @@
           }
         },
         {
-          "rank": 26,
+          "rank": 27,
           "model": "GPT-6 Astra",
           "organization": "",
           "score": 71.52,
@@ -9494,7 +9504,7 @@
           }
         },
         {
-          "rank": 27,
+          "rank": 28,
           "model": "GPT-6.1 Sol",
           "organization": "",
           "score": 71.5,
@@ -9504,7 +9514,7 @@
           }
         },
         {
-          "rank": 28,
+          "rank": 29,
           "model": "GLM 5.3 Flash",
           "organization": "",
           "score": 71.4,
@@ -9514,23 +9524,13 @@
           }
         },
         {
-          "rank": 29,
+          "rank": 30,
           "model": "Muse Spark Open",
           "organization": "",
           "score": 71.05,
           "score_display": "71.05%",
           "extra": {
             "cost": "$5.43"
-          }
-        },
-        {
-          "rank": 30,
-          "model": "DeepSeek V4 Pro 0813",
-          "organization": "",
-          "score": 71.01,
-          "score_display": "71.01%",
-          "extra": {
-            "cost": "$0.87"
           }
         }
       ]
@@ -9543,7 +9543,7 @@
       "metric": "Accuracy (%)",
       "higher_is_better": true,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:17+08:00",
+      "fetched_at": "2026-12-21T09:09:39+08:00",
       "stale": false,
       "total_models": 33,
       "entries": [
@@ -9857,7 +9857,7 @@
       "metric": "Hallucination (%)",
       "higher_is_better": false,
       "updated_at": "",
-      "fetched_at": "2026-12-20T23:20:16+08:00",
+      "fetched_at": "2026-12-21T09:09:38+08:00",
       "stale": false,
       "total_models": 120,
       "entries": [

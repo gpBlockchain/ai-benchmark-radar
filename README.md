@@ -2,10 +2,10 @@
 
 自动化追踪全球主流与细分 AI 模型评测榜单及评测动态，每周一北京时间 `09:00`（UTC+8）通过 GitHub Actions 自动刷新。
 
-- **最新快照**：`2026-W51` · 更新时间：`2026-12-20T23:20:28+08:00` (Asia/Shanghai, UTC+8)
-- **已接入活跃榜单**：`38` 个（累计追踪 `3738` 条模型评测记录）
+- **最新快照**：`2026-W52` · 更新时间：`2026-12-21T09:09:50+08:00` (Asia/Shanghai, UTC+8)
+- **已接入活跃榜单**：`38` 个（累计追踪 `3749` 条模型评测记录）
 - **采集状态**：`15` 个采集器正常 / `0` 个异常（失败源自动保留上期快照并标 `stale`）
-- **周报归档**：[`reports/2026-W51.md`](reports/2026-W51.md) · **全网评测源调研目录**：[`CATALOG.md`](CATALOG.md)
+- **周报归档**：[`reports/2026-W52.md`](reports/2026-W52.md) · **全网评测源调研目录**：[`CATALOG.md`](CATALOG.md)
 
 ## 榜单总览（Top 5）
 
@@ -56,7 +56,7 @@
 | 5 | Claude Opus 5.5 (High) | anthropic | 1510.8 |
 
 #### [Vals Index (GDP-Weighted)](https://www.vals.ai/benchmarks/vals_index)
-> Metric: `Accuracy (%)` · Models tracked: `36`
+> Metric: `Accuracy (%)` · Models tracked: `37`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -159,7 +159,7 @@
 | 5 | GPT-6.1 Sol | — | 94.2% |
 
 #### [Epoch FrontierMath (Tiers 1-3 v2)](https://epoch.ai/benchmarks/frontiermath)
-> Metric: `Accuracy (%)` · Models tracked: `141` · Updated `2026-12-17`
+> Metric: `Accuracy (%)` · Models tracked: `143` · Updated `2026-12-18`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -170,7 +170,7 @@
 | 5 | gpt-6.2-sol_max | OpenAI | 92.6% |
 
 #### [Epoch FrontierMath (Tier 4 v2)](https://epoch.ai/benchmarks/frontiermath)
-> Metric: `Accuracy (%)` · Models tracked: `97` · Updated `2026-12-17`
+> Metric: `Accuracy (%)` · Models tracked: `99` · Updated `2026-12-18`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -181,7 +181,7 @@
 | 5 | gpt-6-astra_high | OpenAI | 97.6% |
 
 #### [GPQA Diamond (Epoch AI)](https://epoch.ai/benchmarks/gpqa-diamond)
-> Metric: `Accuracy (%)` · Models tracked: `358` · Updated `2026-12-17`
+> Metric: `Accuracy (%)` · Models tracked: `360` · Updated `2026-12-18`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -238,7 +238,7 @@
 | 5 | o3-pro-2025-06-10_medium | OpenAI | 88.9% |
 
 #### [SimpleQA Verified (Epoch AI)](https://epoch.ai/benchmarks)
-> Metric: `Accuracy (%)` · Models tracked: `120` · Updated `2026-12-17`
+> Metric: `Accuracy (%)` · Models tracked: `122` · Updated `2026-12-18`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -409,7 +409,7 @@
 | 5 | tencent/Hy4-preview | tencent | 61.6% |
 
 #### [Vals Finance Index](https://www.vals.ai/benchmarks/finance_index)
-> Metric: `Accuracy (%)` · Models tracked: `54`
+> Metric: `Accuracy (%)` · Models tracked: `55`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -420,7 +420,7 @@
 | 5 | Claude Opus 5.5 | — | 65.34% |
 
 #### [Vals Legal Index](https://www.vals.ai/benchmarks/legal_index)
-> Metric: `Accuracy (%)` · Models tracked: `46`
+> Metric: `Accuracy (%)` · Models tracked: `47`
 
 | Rank | Model | Org | Accuracy (%) |
 |---:|---|---|---:|
@@ -463,22 +463,22 @@
 
 | Collector | Status | Boards | Duration | Notes |
 |---|---|---:|---:|---|
-| `clinical_bench` | OK | 1 | 0.3s | — |
-| `epoch_ai` | OK | 7 | 0.8s | — |
-| `forecastbench` | OK | 1 | 0.2s | — |
-| `gaia` | OK | 1 | 0.4s | — |
-| `hf_official` | OK | 2 | 0.3s | — |
-| `html_boards` | OK | 9 | 5.2s | — |
-| `livebench` | OK | 1 | 0.6s | — |
-| `lmarena` | OK | 7 | 1.2s | — |
-| `medbench` | OK | 3 | 1.9s | — |
+| `clinical_bench` | OK | 1 | 0.4s | — |
+| `epoch_ai` | OK | 7 | 0.6s | — |
+| `forecastbench` | OK | 1 | 0.3s | — |
+| `gaia` | OK | 1 | 0.6s | — |
+| `hf_official` | OK | 2 | 0.2s | — |
+| `html_boards` | OK | 9 | 5.5s | — |
+| `livebench` | OK | 1 | 0.7s | — |
+| `lmarena` | OK | 7 | 1.7s | — |
+| `medbench` | OK | 3 | 0.9s | — |
 | `osworld` | OK | 1 | 0.2s | — |
-| `simplebench` | OK | 1 | 0.3s | — |
+| `simplebench` | OK | 1 | 0.1s | — |
 | `superclue` | OK | 1 | 1.2s | — |
 | `swe_bench_live` | OK | 1 | 0.2s | — |
-| `terminal_bench` | OK | 1 | 1.5s | — |
-| `vectara` | OK | 1 | 0.4s | — |
-| `news_rss` | OK | 40 items | 6.1s | — |
+| `terminal_bench` | OK | 1 | 1.7s | — |
+| `vectara` | OK | 1 | 0.5s | — |
+| `news_rss` | OK | 40 items | 6.5s | — |
 
 ## 本地运行
 

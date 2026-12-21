@@ -1,7 +1,35 @@
 {
-  "week_id": "2026-W51",
-  "previous_week_id": null,
-  "is_baseline": true,
-  "board_changes": {},
+  "week_id": "2026-W52",
+  "previous_week_id": "2026-W51",
+  "is_baseline": false,
+  "board_changes": {
+    "hf_agents_last_exam": {
+      "status": "changed",
+      "leader_changed": false,
+      "new_entrants": [],
+      "movers": [
+        {
+          "model": "moonshotai/Kimi-K3",
+          "rank": 5,
+          "prev_rank": 7,
+          "rank_delta": 2,
+          "score_delta": 1.316,
+          "score": "28.3%"
+        }
+      ]
+    },
+    "vals_legal": {
+      "status": "changed",
+      "leader_changed": false,
+      "new_entrants": [
+        {
+          "rank": 10,
+          "model": "Muse Glimmer 1.5 30B",
+          "score": "76.12%"
+        }
+      ],
+      "movers": []
+    }
+  },
   "highlights": []
 }
